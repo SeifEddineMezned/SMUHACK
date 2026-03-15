@@ -1,0 +1,41 @@
+
+[1mÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ[0m
+[1m  DETERMINISTIC DEMO ÔÇö Student Seif[0m
+[1m  Student ID : student_seif_demo[0m
+[1m  Target     : http://localhost:8000[0m
+[1mÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ[0m
+
+  [1m[96mÔûÂ  D0 ÔÇö System health gate[0m
+    [92mÔ£ô[0m Server online
+    [92mÔ£ô[0m LLM ready  [93m(True)[0m
+    [92mÔ£ô[0m Neo4j connected
+
+  [1m[96mÔûÂ  D1 ÔÇö Seed knowledge base[0m
+    [92mÔ£ô[0m FAISS indexed  [93m(indexed=3)[0m
+    [92mÔ£ô[0m Concept 'functions' in Neo4j
+    [92mÔ£ô[0m Concept 'stack_frames' in Neo4j
+    [92mÔ£ô[0m Concept 'recursion' in Neo4j
+    [92mÔ£ô[0m Edge functions ÔåÆ stack_frames
+    [92mÔ£ô[0m Edge stack_frames ÔåÆ recursion
+
+  [1m[96mÔûÂ  D2 ÔÇö Register student_seif concepts[0m
+    [92mÔ£ô[0m Registered 'functions'
+    [92mÔ£ô[0m Registered 'stack_frames'
+    [92mÔ£ô[0m Registered 'recursion'
+
+  [1m[96mÔûÂ  D3 ÔÇö Simulate Seif's weak performance[0m
+    [92mÔ£ô[0m Interactions ingested
+
+    Mastery profile after weak interactions:
+    functions       : 0.9668
+    stack_frames    : 0.3660
+    recursion       : 0.3474
+    [92mÔ£ô[0m Functions mastery > recursion mastery (story correct)  [93m(func=0.967 > rec=0.347)[0m
+    [92mÔ£ô[0m Recursion is the weakest concept  [93m(rec=0.347)[0m
+
+  [1m[96mÔûÂ  D4 ÔÇö Read initial Digital Twin state[0m
+    [91mÔ£ù[0m Initial twin state  [91m({"detail":"Internal server error","error":"RiskEngine.predict() got an unexpected keyword argument 'mastery_map'"})[0m
+
+[1mÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ[0m
+[1m  DEMO RESULT: 15/16 checks passed[0m  [91mÔÇö 1 CHECK(S) FAILED[0m
+[1mÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ[0m

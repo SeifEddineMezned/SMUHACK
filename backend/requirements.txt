@@ -1,0 +1,48 @@
+# ============================================================
+# Student Digital Twin Backend — requirements.txt
+# All packages are open-source; no proprietary API keys needed
+# ============================================================
+
+# --- Core Web Framework ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+python-multipart==0.0.9
+httpx==0.27.0
+
+# --- BKT / IRT / Risk Engine ---
+numpy==1.26.4
+scipy==1.13.0
+scikit-learn==1.4.2
+xgboost==2.0.3
+pandas==2.2.2
+
+# --- Knowledge Graph (Neo4j) ---
+neo4j==5.19.0
+
+# --- Vector Database ---
+faiss-cpu==1.8.0          # swap to faiss-gpu if CUDA available
+chromadb==0.5.0           # optional second VDB
+
+# --- Embeddings (local, no API) ---
+sentence-transformers==3.0.1   # uses SBERT / MiniLM locally
+
+# --- LLM Inference (bare-metal C++ bindings) ---
+llama-cpp-python==0.2.75       # pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+
+# --- Async Utilities ---
+asyncio==3.4.3
+anyio==4.3.0
+aiofiles==23.2.1
+
+# --- Logging & Observability ---
+structlog==24.1.0
+rich==13.7.1
+
+# --- Serialisation ---
+orjson==3.10.3
+
+# --- Testing ---
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0

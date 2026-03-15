@@ -1,0 +1,12 @@
+{
+  "target_concept": "recursion",
+  "target_concept_label": "Recursion",
+  "primary_root_cause": "stack_frames",
+  "primary_root_cause_label": "Stack Frames",
+  "causal_chain": ["Stack Frames", "Recursion"],
+  "diagnosis_summary": "Recursion is weak because stack frames are unstable.",
+  "prerequisite_focus": "stack_frames",
+  "prerequisite_focus_label": "Stack Frames",
+  "confidence": 0.92,
+  "rationale": "Prerequisite gaps are destabilising 'recursion'. Reviewing foundations will unlock deeper understanding."
+}

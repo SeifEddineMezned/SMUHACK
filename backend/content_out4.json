@@ -1,0 +1,1 @@
+Error 400: {"detail":"Failed to load twin state for student: 404: No data found for student 'student_seif_demo'. Run /ingest/interaction first."}

@@ -1,0 +1,90 @@
+Fetching Slides...
+{
+  "title": "Reviewing Recursion",
+  "subtitle": "Focusing on stack_frames",
+  "student_focus_note": "Generated specifically to target your prerequisite needs.",
+  "slides": [
+    {
+      "title": "Why Stack Frames Relate to Recursion",
+      "purpose": "remediation",
+      "body_points": [
+        "Stack frames are created for each recursive call. Let's explore this concept with a simple example."
+      ],
+      "equations": [],
+      "visual_type": "text_only",
+      "visual_description": "None",
+      "speaker_notes": "Focus on the key concepts."
+    },
+    {
+      "title": "Recap: Understanding Stack Frames",
+      "purpose": "remediation",
+      "body_points": [
+        "Each recursive call adds a new frame to the stack. This is crucial for understanding how recursion works."
+      ],
+      "equations": [],
+      "visual_type": "text_only",
+      "visual_description": "None",
+      "speaker_notes": "Focus on the key concepts."
+    }
+  ]
+}
+
+Fetching Video Spec...
+{
+  "video_title": "Exploring Recursion",
+  "student_reason": "Student repeatedly failed 'recursion' questions due to a gap in 'stack_frames', leading to At-Risk status.",
+  "duration_target_sec": 30,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "start_sec": 0,
+      "duration_sec": 10,
+      "purpose": "context_setting",
+      "narration": "0:00 - Hook into the importance of stack frames for recursion.",
+      "on_screen_text": [
+        "Stack Frames",
+        "Key Focus"
+      ],
+      "visual_template": "full_screen_graphic",
+      "manim_clip_key": "stack_frames_push_followup",
+      "animation_instructions": "Animate focusing on stack_frames",
+      "equations": [],
+      "transition": "crossfade"
+    },
+    {
+      "scene_id": "scene_2",
+      "start_sec": 10,
+      "duration_sec": 10,
+      "purpose": "remediation",
+      "narration": "1:00 - Visual explanation showing how each call creates a new frame.",
+      "on_screen_text": [
+        "Stack Frames",
+        "Apply"
+      ],
+      "visual_template": "split_screen",
+      "manim_clip_key": "stack_frames_push",
+      "animation_instructions": "Animate focusing on stack_frames",
+      "equations": [],
+      "transition": "crossfade"
+    },
+    {
+      "scene_id": "scene_3",
+      "start_sec": 20,
+      "duration_sec": 10,
+      "purpose": "application",
+      "narration": "2:30 - Applying this concept to recursive functions.",
+      "on_screen_text": [
+        "Stack Frames",
+        "Apply"
+      ],
+      "visual_template": "split_screen",
+      "manim_clip_key": "stack_frames_push_followup",
+      "animation_instructions": "Animate focusing on stack_frames",
+      "equations": [],
+      "transition": "fade_to_black"
+    }
+  ]
+}
+
+Fetching Podcast Spec...
+Exception: timed out

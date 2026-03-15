@@ -1,0 +1,70 @@
+# ── Root Exclusions ──
+frontend/
+.pytest_cache/
+*.pdf
+*.mp4
+backend_architecture.md
+
+# ── Dependencies ──
+node_modules/
+vendor/
+
+# ── Secrets / ENV ──
+.env
+.env.*
+*.pem
+*.key
+
+# ── Logs ──
+*.log
+logs/
+error.log
+debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Test Files and Folders ──
+test/
+tests/
+__tests__/
+__mocks__/
+*.test.js
+*.test.jsx
+*.test.ts
+*.test.tsx
+*.spec.js
+*.spec.jsx
+*.spec.ts
+*.spec.tsx
+coverage/
+
+# ── Temp / Cache ──
+tmp/
+temp/
+.tmp/
+.cache/
+cache/
+*.tmp
+
+# ── Build Output ──
+dist/
+build/
+.next/
+out/
+.parcel-cache/
+.turbo/
+
+# ── OS / Editor Junk ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Python / Other Junk ──
+__pycache__/
+*.pyc
+
+# ── Project Specific Outputs/Demos ──
+
+backend/local_content_gen/outputs/

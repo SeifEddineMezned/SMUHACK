@@ -1,0 +1,54 @@
+{
+  "concept_id": "recursion",
+  "concept_name": "Recursion",
+  "difficulty_level": 0.6,
+  "target_student_mastery": 0.9996,
+  "learning_goal": "After studying this material, the student will be able to explain recursion with examples and identify common mistakes.",
+  "key_concepts": [
+    "Functions",
+    "Stack Frames"
+  ],
+  "common_misconceptions": [
+    "Thinking that a recursive function doesn't need a base case or can recurse indefinitely without one."
+  ],
+  "key_examples": [
+    "Factorial calculation, Fibonacci sequence generation"
+  ],
+  "prerequisite_summary": "The student should understand functions and stack frames.",
+  "slide_outline": [
+    "Slide 1: Introduction to Recursion",
+    "Slide 2: What is Recursion?",
+    "Slide 3: Base Case in Recursion",
+    "Slide 4: Examples of Recursive Functions",
+    "Slide 5: Common Mistakes"
+  ],
+  "video_outline": [
+    "0:00 - Hook and motivation with examples",
+    "1:00 - Explanation of recursion and stack frames",
+    "2:00 - Detailed example of a recursive function",
+    "3:00 - Quiz on identifying base cases and common mistakes"
+  ],
+  "podcast_outline": [
+    "Opening: why understanding recursion is important",
+    "Explanation: how functions call themselves",
+    "Deep dive: examples and pitfalls",
+    "Wrap up: recap and next steps"
+  ],
+  "narration_script": "Recursion is a function calling itself with a base case to prevent infinite calls. Every recursive function must have a base case that stops the recursion, otherwise it recurses infinitely, exhausting stack memory.",
+  "practice_questions": [
+    "Explain why a recursive function needs a base case.",
+    "Identify and correct common mistakes in this recursive code: `def factorial(n): return n * factorial(n-1)`"
+  ],
+  "recommended_visuals": [
+    "Diagram of a call stack",
+    "Animation showing recursion"
+  ],
+  "source_chunks": [
+    "chunk_0",
+    "chunk_1",
+    "chunk_2",
+    "chunk_3",
+    "chunk_4"
+  ],
+  "n_prereqs_covered": 2
+}

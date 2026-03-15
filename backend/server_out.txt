@@ -1,0 +1,109 @@
+2026-03-15 02:52:19.866541: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-03-15 02:52:20.560183: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\msi\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-15 02:52:25 [warning  ] risk_model_not_found           fallback=heuristic rules path=models\risk_classifier.joblib
+INFO:     Started server process [24584]
+INFO:     Waiting for application startup.
+{"service": "StudentDigitalTwin", "env": "development", "event": "startup_begin", "level": "info", "timestamp": "2026-03-15T01:52:25.231673Z"}
+{"event": "loading_embedding_model", "level": "info", "timestamp": "2026-03-15T01:52:25.231673Z"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "mode": "offline_first", "event": "loading_embedding_model", "level": "info", "timestamp": "2026-03-15T01:52:25.231673Z"}
+Use pytorch device_name: cuda
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"source": "local_cache", "event": "embedding_model_ready", "level": "info", "timestamp": "2026-03-15T01:52:27.700260Z"}
+{"n_vectors": 40, "event": "faiss_index_loaded", "level": "info", "timestamp": "2026-03-15T01:52:27.713223Z"}
+{"event": "connecting_neo4j", "level": "info", "timestamp": "2026-03-15T01:52:27.713223Z"}
+{"uri": "bolt://localhost:7687", "event": "neo4j_connected", "level": "info", "timestamp": "2026-03-15T01:52:27.775038Z"}
+Received notification from DBMS server: <GqlStatusObject gql_status='00NA0', status_description="note: successful completion - index or constraint already exists. The command 'CREATE CONSTRAINT IF NOT EXISTS FOR (e:Concept) REQUIRE (e.id) IS UNIQUE' has no effect. The index or constraint specified by 'CONSTRAINT constraint_2c536f4c FOR (e:Concept) REQUIRE (e.id) IS UNIQUE' already exists.", position=None, raw_classification='SCHEMA', classification=<NotificationClassification.SCHEMA: 'SCHEMA'>, raw_severity='INFORMATION', severity=<NotificationSeverity.INFORMATION: 'INFORMATION'>, diagnostic_record={'_classification': 'SCHEMA', '_severity': 'INFORMATION', 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CREATE CONSTRAINT IF NOT EXISTS FOR (c:Concept) REQUIRE c.id IS UNIQUE'
+Received notification from DBMS server: <GqlStatusObject gql_status='00NA0', status_description="note: successful completion - index or constraint already exists. The command 'CREATE RANGE INDEX IF NOT EXISTS FOR (e:Concept) ON (e.name)' has no effect. The index or constraint specified by 'RANGE INDEX index_a2e6ffda FOR (e:Concept) ON (e.name)' already exists.", position=None, raw_classification='SCHEMA', classification=<NotificationClassification.SCHEMA: 'SCHEMA'>, raw_severity='INFORMATION', severity=<NotificationSeverity.INFORMATION: 'INFORMATION'>, diagnostic_record={'_classification': 'SCHEMA', '_severity': 'INFORMATION', 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CREATE INDEX IF NOT EXISTS FOR (c:Concept) ON (c.name)'
+{"event": "neo4j_schema_ready", "level": "info", "timestamp": "2026-03-15T01:52:27.788942Z"}
+{"event": "rag_pipeline_ready", "level": "info", "timestamp": "2026-03-15T01:52:27.788942Z"}
+{"path": "models/qwen2.5-3b-instruct-q4_k_m.gguf", "event": "loading_llm_model", "level": "info", "timestamp": "2026-03-15T01:52:27.788942Z"}
+{"model_path": "models/qwen2.5-3b-instruct-q4_k_m.gguf", "event": "llm_loading", "level": "info", "timestamp": "2026-03-15T01:52:27.788942Z"}
+{"n_ctx": 4096, "n_gpu_layers": 0, "event": "llm_ready", "level": "info", "timestamp": "2026-03-15T01:52:28.472239Z"}
+{"service": "StudentDigitalTwin", "event": "startup_complete", "level": "info", "timestamp": "2026-03-15T01:52:28.473241Z"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58340 - "POST /assets/slides HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:58343 - "POST /assets/video-spec HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:58345 - "POST /assets/podcast HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:63577 - "GET /health HTTP/1.1" 200 OK
+
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00,  2.43it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00,  2.42it/s]
+{"count": 3, "total": 43, "event": "faiss_texts_added", "level": "info", "timestamp": "2026-03-15T01:55:49.090017Z"}
+INFO:     127.0.0.1:63577 - "POST /knowledge/index HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /knowledge/concept?concept_id=functions&name=Functions&description=Named%20reusable%20code%20blocks.&difficulty=0.1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /knowledge/concept?concept_id=stack_frames&name=Stack%20Frames&description=Call-stack%20memory%20regions%20per%20invocation.&difficulty=0.3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /knowledge/concept?concept_id=recursion&name=Recursion&description=Self-referential%20function%20reduction%20pattern.&difficulty=0.6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /knowledge/prerequisite?prerequisite_id=functions&concept_id=stack_frames HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /knowledge/prerequisite?prerequisite_id=stack_frames&concept_id=recursion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /ingest/register-concept HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /ingest/register-concept HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /ingest/register-concept HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "POST /ingest/interaction HTTP/1.1" 200 OK
+{"student": "student_seif_demo", "level": "info", "label": "At-Risk", "event": "risk_predicted", "timestamp": "2026-03-15T01:55:49.182675Z"}
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.87, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:55:49.184361Z"}
+{"weak": "recursion", "n_candidates": 0, "top_cause": null, "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:55:49.185444Z"}
+INFO:     127.0.0.1:63577 - "GET /student/student_seif_demo/twin HTTP/1.1" 200 OK
+{"weak": "recursion", "n_candidates": 1, "top_cause": "stack_frames", "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:55:49.199676Z"}
+{"weak": "stack_frames", "n_candidates": 0, "top_cause": null, "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:55:49.200680Z"}
+INFO:     127.0.0.1:63577 - "POST /diagnosis/root-cause HTTP/1.1" 200 OK
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.87, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:55:49.205794Z"}
+{"weak": "recursion", "n_candidates": 1, "top_cause": "stack_frames", "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:55:49.205794Z"}
+{"weak": "stack_frames", "n_candidates": 0, "top_cause": null, "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:55:49.205794Z"}
+{"student": "student_seif_demo", "action": "prerequisite_review", "concept": "recursion", "score": 0.7073, "event": "intervention_selected", "level": "info", "timestamp": "2026-03-15T01:55:49.205794Z"}
+INFO:     127.0.0.1:63577 - "POST /intervention/next HTTP/1.1" 200 OK
+{"student": "student_seif_demo", "concept": "recursion", "mastery_pre": 0.34742070694479754, "theta_pre": -0.7577606583726776, "event": "pre_state_recorded", "level": "info", "timestamp": "2026-03-15T01:55:49.208741Z"}
+{"student": "student_seif_demo", "concept": "recursion", "n_items": 5, "theta": -0.7577606583726776, "event": "quiz_generated", "level": "info", "timestamp": "2026-03-15T01:55:49.208741Z"}
+INFO:     127.0.0.1:63577 - "POST /assessment/generate HTTP/1.1" 200 OK
+{"student": "student_seif_demo", "concept": "recursion", "score": 1.0, "n_correct": 5, "event": "quiz_scored", "level": "info", "timestamp": "2026-03-15T01:55:49.210246Z"}
+{"student": "student_seif_demo", "concept": "recursion", "mastery_gain": 0.6521, "effectiveness": 0.6916, "retention": 0.75, "event": "post_intervention_update", "level": "info", "timestamp": "2026-03-15T01:55:49.226915Z"}
+INFO:     127.0.0.1:63577 - "POST /assessment/submit HTTP/1.1" 200 OK
+{"student": "student_seif_demo", "level": "info", "label": "Safe", "event": "risk_predicted", "timestamp": "2026-03-15T01:55:49.238798Z"}
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.875, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:55:49.240843Z"}
+{"weak": "stack_frames", "n_candidates": 0, "top_cause": null, "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:55:49.240843Z"}
+INFO:     127.0.0.1:63577 - "GET /student/student_seif_demo/twin HTTP/1.1" 200 OK
+{"student": "student_seif_demo", "level": "info", "label": "Safe", "event": "risk_predicted", "timestamp": "2026-03-15T01:55:52.057037Z"}
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.875, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:55:52.058029Z"}
+{"weak": "stack_frames", "n_candidates": 0, "top_cause": null, "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:55:52.058553Z"}
+DEBUG content_spec: student_seif_demo::recursion state_stage=pre_intervention
+DEBUG piu keys: ['student_seif_demo::recursion']
+{"weak": "recursion", "n_candidates": 1, "top_cause": "stack_frames", "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:55:52.074167Z"}
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.87, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:55:52.077168Z"}
+{"student": "student_seif_demo", "action": "prerequisite_review", "concept": "recursion", "score": 0.7073, "event": "intervention_selected", "level": "info", "timestamp": "2026-03-15T01:55:52.079463Z"}
+
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00, 15.72it/s]
+{"n_chunks": 5, "n_prereqs": 2, "concept": "Recursion", "event": "rag_context_built", "level": "info", "timestamp": "2026-03-15T01:55:52.201363Z"}
+{"concept": "recursion", "modality": "video", "is_prereq_gap": true, "llm_filled": true, "event": "personalized_content_spec_generated", "level": "info", "timestamp": "2026-03-15T01:57:01.031948Z"}
+SlideGen Error: 'NoneType' object has no attribute 'to_prompt_string'
+INFO:     127.0.0.1:63580 - "POST /assets/slides HTTP/1.1" 200 OK
+{"student": "student_seif_demo", "level": "info", "label": "Safe", "event": "risk_predicted", "timestamp": "2026-03-15T01:57:03.292645Z"}
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.875, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:57:03.292645Z"}
+{"weak": "stack_frames", "n_candidates": 0, "top_cause": null, "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:57:03.292645Z"}
+DEBUG content_spec: student_seif_demo::recursion state_stage=pre_intervention
+DEBUG piu keys: ['student_seif_demo::recursion']
+{"weak": "recursion", "n_candidates": 1, "top_cause": "stack_frames", "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:57:03.301582Z"}
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.87, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:57:03.301844Z"}
+{"student": "student_seif_demo", "action": "prerequisite_review", "concept": "recursion", "score": 0.7073, "event": "intervention_selected", "level": "info", "timestamp": "2026-03-15T01:57:03.301844Z"}
+
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00, 61.34it/s]
+{"n_chunks": 5, "n_prereqs": 2, "concept": "Recursion", "event": "rag_context_built", "level": "info", "timestamp": "2026-03-15T01:57:03.324392Z"}
+{"concept": "recursion", "modality": "video", "is_prereq_gap": true, "llm_filled": true, "event": "personalized_content_spec_generated", "level": "info", "timestamp": "2026-03-15T01:57:48.734126Z"}
+INFO:     127.0.0.1:58376 - "POST /assets/video-spec HTTP/1.1" 200 OK
+{"student": "student_seif_demo", "level": "info", "label": "Safe", "event": "risk_predicted", "timestamp": "2026-03-15T01:57:51.306778Z"}
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.875, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:57:51.306778Z"}
+{"weak": "stack_frames", "n_candidates": 0, "top_cause": null, "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:57:51.306778Z"}
+DEBUG content_spec: student_seif_demo::recursion state_stage=pre_intervention
+DEBUG piu keys: ['student_seif_demo::recursion']
+{"weak": "recursion", "n_candidates": 1, "top_cause": "stack_frames", "event": "root_cause_diagnosed", "level": "info", "timestamp": "2026-03-15T01:57:51.317441Z"}
+{"student": "student_seif_demo", "n_concepts": 3, "overall_pass": 0.87, "high_risk": [], "event": "trajectory_forecast", "level": "info", "timestamp": "2026-03-15T01:57:51.317441Z"}
+{"student": "student_seif_demo", "action": "prerequisite_review", "concept": "recursion", "score": 0.7073, "event": "intervention_selected", "level": "info", "timestamp": "2026-03-15T01:57:51.317441Z"}
+
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00, 53.60it/s]
+{"n_chunks": 5, "n_prereqs": 2, "concept": "Recursion", "event": "rag_context_built", "level": "info", "timestamp": "2026-03-15T01:57:51.370901Z"}
+{"concept": "recursion", "modality": "video", "is_prereq_gap": true, "llm_filled": true, "event": "personalized_content_spec_generated", "level": "info", "timestamp": "2026-03-15T04:11:35.401941Z"}

@@ -1,0 +1,51 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.8, pytest-8.2.0, pluggy-1.6.0
+rootdir: C:\Users\msi\Desktop\SMUHACK\backend
+configfile: pyproject.toml
+plugins: anyio-4.3.0, Faker-37.0.0, langsmith-0.5.1, asyncio-0.23.6, xdist-3.8.0
+asyncio: mode=Mode.AUTO
+collected 55 items
+
+tests\test_intelligence_engine.py ...................................... [ 69%]
+................F                                                        [100%]
+
+================================== FAILURES ===================================
+_____________ TestMockDetection.test_faiss_search_returns_results _____________
+
+self = <tests.test_intelligence_engine.TestMockDetection object at 0x00000224D07610A0>
+client = <httpx.Client object at 0x00000224D07A4A40>
+
+    def test_faiss_search_returns_results(self, client: httpx.Client) -> None:
+        """If FAISS returns 0 results for seeded text, retrieval is broken."""
+        r = client.get("/knowledge/search",
+                       params={"query": "recursion stack frames", "limit": 5})
+        if r.status_code == 200:
+            results = r.json().get("results", [])
+>           assert len(results) > 0, "FAISS returning empty results for known indexed content"
+E           AssertionError: FAISS returning empty results for known indexed content
+E           assert 0 > 0
+E            +  where 0 = len([])
+
+tests\test_intelligence_engine.py:735: AssertionError
+============================== warnings summary ===============================
+tests\test_intelligence_engine.py:643
+  C:\Users\msi\Desktop\SMUHACK\backend\tests\test_intelligence_engine.py:643: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.timeout(TIMEOUT)
+
+tests\test_intelligence_engine.py:652
+  C:\Users\msi\Desktop\SMUHACK\backend\tests\test_intelligence_engine.py:652: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.timeout(TIMEOUT)
+
+tests\test_intelligence_engine.py:665
+  C:\Users\msi\Desktop\SMUHACK\backend\tests\test_intelligence_engine.py:665: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.timeout(TIMEOUT)
+
+tests\test_intelligence_engine.py:675
+  C:\Users\msi\Desktop\SMUHACK\backend\tests\test_intelligence_engine.py:675: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.timeout(TIMEOUT)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_intelligence_engine.py::TestMockDetection::test_faiss_search_returns_results
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+============ 1 failed, 54 passed, 4 warnings in 142.76s (0:02:22) =============

@@ -1,0 +1,8 @@
+{
+  "action_type": "prerequisite_review",
+  "target_concept": "recursion",
+  "target_concept_label": "Recursion",
+  "score": 0.7073,
+  "recommended_modality": "video",
+  "rationale": "Prerequisite gaps are destabilising 'recursion'. Reviewing foundations will unlock deeper understanding of how functions call themselves using the call stack."
+}

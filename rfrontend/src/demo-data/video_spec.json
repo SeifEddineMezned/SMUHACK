@@ -1,0 +1,37 @@
+{
+  "video_title": "Exploring Recursion: The Stack Frames Story",
+  "student_reason": "Student repeatedly failed 'recursion' questions due to a gap in 'stack_frames', leading to At-Risk status.",
+  "duration_target_sec": 120,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "start_sec": 0,
+      "duration_sec": 30,
+      "purpose": "context_setting",
+      "narration": "Have you ever wondered what actually happens inside your computer when a function calls itself? Today we are going to unlock that mystery by understanding stack frames — the foundation of all recursive thinking.",
+      "on_screen_text": ["Stack Frames", "The Key to Recursion"],
+      "visual_template": "full_screen_graphic",
+      "transition": "crossfade"
+    },
+    {
+      "scene_id": "scene_2",
+      "start_sec": 30,
+      "duration_sec": 45,
+      "purpose": "remediation",
+      "narration": "Each time a function is called, a new frame is pushed onto the call stack. Think of it like stacking trays in a cafeteria. Each tray is a frame — holding local variables and a return address. When factorial(3) calls factorial(2), a new tray appears on top.",
+      "on_screen_text": ["Call Stack", "factorial(3)", "factorial(2)", "factorial(1)"],
+      "visual_template": "split_screen",
+      "transition": "crossfade"
+    },
+    {
+      "scene_id": "scene_3",
+      "start_sec": 75,
+      "duration_sec": 45,
+      "purpose": "application",
+      "narration": "When we hit the base case — factorial(0) — the stack unwinds. Each frame returns its value to the one below it, like lifting trays off the stack one by one. Recursion is just the stack dancing.",
+      "on_screen_text": ["Base Case Reached", "Stack Unwinds", "Return Values Flow Down"],
+      "visual_template": "full_screen_graphic",
+      "transition": "fade_to_black"
+    }
+  ]
+}

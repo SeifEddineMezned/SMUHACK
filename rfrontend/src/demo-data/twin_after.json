@@ -1,0 +1,20 @@
+{
+  "student_id": "student_seif_demo",
+  "student_name": "Seif",
+  "snapshot_type": "after",
+  "theta": -0.1438,
+  "risk_label": "Safe",
+  "overall_pass_prob": 0.875,
+  "knowledge_gaps": [],
+  "concept_masteries": {
+    "functions": 0.9668,
+    "stack_frames": 0.8520,
+    "recursion": 0.8240
+  },
+  "recommended_focus": "Advance to 'Advanced Recursion Applications'",
+  "readiness_indicator": "Ready",
+  "mastery_gain": 0.6521,
+  "effectiveness": 0.6916,
+  "retention": 0.7500,
+  "feedback": "Excellent progress. Mastery gained 65%. Your understanding of stack frames has solidified your recursion model."
+}

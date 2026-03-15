@@ -1,0 +1,91 @@
+{
+  "generation_metadata": {
+    "student_id": "student_seif_demo",
+    "concept_id": "recursion",
+    "concept_name": "Recursion",
+    "generated_for_reason": "Student repeatedly failed 'recursion' questions due to a gap in 'stack_frames', leading to At-Risk status.",
+    "intervention_type": "prerequisite_review",
+    "recommended_modality": "video",
+    "modality_reason": "Video selected to clearly narrate the structural buildup of 'stack_frames', which strictly reading fails to convey for this high-fragility/high-risk student."
+  },
+  "student_state_snapshot": {
+    "student_level": "novice",
+    "current_mastery": 0.3474,
+    "target_mastery": 0.85,
+    "mastery_gap": 0.5026,
+    "ability_theta": -0.7578,
+    "risk_label": "At-Risk",
+    "root_cause_chain": [
+      "Stack Frames",
+      "Recursion"
+    ],
+    "prerequisite_focus": "stack_frames"
+  },
+  "pedagogical_strategy": {
+    "learning_goal": "The student will build a stable mental model of recursion by strengthening understanding of stack frames...",
+    "remediation_goal": "Repair the assumption that recursion is self-referential without first grasping how each recursive call creates a new frame in memory.",
+    "targeted_misconceptions": [
+      "misunderstanding recursion as simply repeating code",
+      "confusion about the creation of new frames with each recursive call"
+    ]
+  },
+  "expected_outcomes": {
+    "expected_mastery_gain": 0.25,
+    "expected_risk_reduction": {
+      "from": "At-Risk",
+      "to": "At-Risk"
+    },
+    "expected_theta_gain": 0.3,
+    "next_concept_if_successful": "advanced_application"
+  },
+  "assessment_alignment": {
+    "assessment_targets": [
+      "trace application of stack_frames",
+      "identify boundary of recursion"
+    ],
+    "post_learning_check_type": "tracing_exercise",
+    "expected_question_difficulty": -0.5578
+  },
+  "grounding_context": {
+    "course_grounding_summary": "The retrieved passages emphasize that understanding stack frames is essential for grasping recursion. Each recursive call creates a new frame, and total memory usage equals the maximum recursion depth times the frame size.",
+    "source_chunks": [
+      "chunk_0",
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4"
+    ]
+  },
+  "asset_outlines": {
+    "slide_outline": [
+      {
+        "slide_number": 1,
+        "title": "Why Stack Frames Relate to Recursion",
+        "content": "Each time we make a recursive call, a new stack frame is created. This frame includes local variables and the function's execution context."
+      },
+      {
+        "slide_number": 2,
+        "title": "Recap: Understanding Stack Frames",
+        "content": "Stack frames are crucial for recursion because they manage memory allocation and ensure each recursive call has its own space."
+      }
+    ],
+    "video_outline": [
+      "0:00 - Hook into the importance of stack frames in programming.",
+      "1:00 - Visual explanation showing how a new frame is created with each recursive call.",
+      "2:30 - Applying this understanding to see recursion as a series of nested function calls"
+    ],
+    "podcast_outline": [
+      "Intro",
+      "Analogy for stack frames and their role in memory management",
+      "Explanation of recursion using the concept of nested frames"
+    ],
+    "narration_script": "Let's start by visualizing how each recursive call creates a new frame. Think of it like building blocks: with each block (recursive call), we add another layer to our tower (function execution). This ensures that every function has its own space, just like your room at home.",
+    "practice_questions": [
+      "Explain what happens in memory when you make a recursive call and why this is important for understanding recursion."
+    ],
+    "visual_plan": [
+      "Diagram of nested frames",
+      "Animation showing how each frame adds to the stack"
+    ]
+  }
+}

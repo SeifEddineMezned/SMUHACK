@@ -1,0 +1,89 @@
+{
+  "quiz_id": "9264036d-seif-post",
+  "concept": "recursion",
+  "concept_label": "Recursion",
+  "n_items": 3,
+  "theta_at_generation": -0.7578,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What is the output of the following recursive function if called with n=3?\n\ndef f(n):\n  if n == 0: return 0\n  return n + f(n-1)",
+      "options": ["0", "3", "6", "Stack Overflow"],
+      "correct_index": 2,
+      "difficulty": -0.4,
+      "concept_tested": "recursion_tracing"
+    },
+    {
+      "id": "q2",
+      "text": "Consider a function that recursively prints digits of a number. If we write `print(n % 10)` **before** the recursive call `f(n // 10)`, the digits will be printed:",
+      "options": ["In reverse order", "In original order", "In random order", "Infinite loop"],
+      "correct_index": 0,
+      "difficulty": 0.1,
+      "concept_tested": "stack_frames"
+    },
+    {
+      "id": "q3",
+      "text": "When the base case is reached in a recursive function, what happens to the call stack?",
+      "options": ["Cleared immediately", "Begins unwinding returning values", "Stays exactly the same size", "Grows backward"],
+      "correct_index": 1,
+      "difficulty": -0.6,
+      "concept_tested": "stack_frames"
+    },
+    {
+      "id": "q4",
+      "text": "How many times does the function `f` execute internally, if `f(3)` points to `f(n-1)` + `f(n-1)`?",
+      "options": ["3", "7", "15", "8"],
+      "correct_index": 2,
+      "difficulty": 0.8,
+      "concept_tested": "tree_recursion"
+    },
+    {
+      "id": "q5",
+      "text": "What does this code do: `def rev(s): return s if len(s)==1 else rev(s[1:]) + s[0]`?",
+      "options": ["Reverses string", "Returns first char", "Returns last char", "Throws error"],
+      "correct_index": 0,
+      "difficulty": 0.3,
+      "concept_tested": "recursion_tracing"
+    },
+    {
+      "id": "q6",
+      "text": "Why must every recursive method must have a base case?",
+      "options": ["To avoid stack overflow", "To run faster", "To use less heap space", "To avoid compilation errors"],
+      "correct_index": 0,
+      "difficulty": -0.8,
+      "concept_tested": "base_cases"
+    },
+    {
+      "id": "q7",
+      "text": "What is the maximum depth of the call stack when evaluating `factorial(5)`?",
+      "options": ["1", "5", "6", "10"],
+      "correct_index": 2,
+      "difficulty": 0.2,
+      "concept_tested": "stack_frames"
+    },
+    {
+      "id": "q8",
+      "text": "True or False: Variables initialized inside a recursive call are shared with all previous calls.",
+      "options": ["True", "False", "Only strings", "Depends on OS"],
+      "correct_index": 1,
+      "difficulty": -0.2,
+      "concept_tested": "stack_frames"
+    },
+    {
+      "id": "q9",
+      "text": "Which data structure operates most like the Call Stack during recursion?",
+      "options": ["Queue", "Hash Map", "Linked List", "Stack"],
+      "correct_index": 3,
+      "difficulty": -0.5,
+      "concept_tested": "stack_frames"
+    },
+    {
+      "id": "q10",
+      "text": "What happens if you accidentally swap the base case and the recursive step?",
+      "options": ["Fast execution", "Infinite recursion", "Nothing", "Compiler error"],
+      "correct_index": 1,
+      "difficulty": 0.4,
+      "concept_tested": "base_cases"
+    }
+  ]
+}

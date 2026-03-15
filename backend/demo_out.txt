@@ -1,0 +1,103 @@
+
+[1mÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ[0m
+[1m  DETERMINISTIC DEMO ÔÇö Student Seif[0m
+[1m  Student ID : student_seif_demo[0m
+[1m  Target     : http://localhost:8000[0m
+[1mÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ[0m
+
+  [1m[96mÔûÂ  D0 ÔÇö System health gate[0m
+    [92mÔ£ô[0m Server online
+    [92mÔ£ô[0m LLM ready  [93m(True)[0m
+    [92mÔ£ô[0m Neo4j connected
+
+  [1m[96mÔûÂ  D1 ÔÇö Seed knowledge base[0m
+    [92mÔ£ô[0m FAISS indexed  [93m(indexed=3)[0m
+    [92mÔ£ô[0m Concept 'functions' in Neo4j
+    [92mÔ£ô[0m Concept 'stack_frames' in Neo4j
+    [92mÔ£ô[0m Concept 'recursion' in Neo4j
+    [92mÔ£ô[0m Edge functions ÔåÆ stack_frames
+    [92mÔ£ô[0m Edge stack_frames ÔåÆ recursion
+
+  [1m[96mÔûÂ  D2 ÔÇö Register student_seif concepts[0m
+    [92mÔ£ô[0m Registered 'functions'
+    [92mÔ£ô[0m Registered 'stack_frames'
+    [92mÔ£ô[0m Registered 'recursion'
+
+  [1m[96mÔûÂ  D3 ÔÇö Simulate Seif's weak performance[0m
+    [92mÔ£ô[0m Interactions ingested
+
+    Mastery profile after weak interactions:
+    functions       : 0.9668
+    stack_frames    : 0.3660
+    recursion       : 0.3474
+    [92mÔ£ô[0m Functions mastery > recursion mastery (story correct)  [93m(func=0.967 > rec=0.347)[0m
+    [92mÔ£ô[0m Recursion is the weakest concept  [93m(rec=0.347)[0m
+
+  [1m[96mÔûÂ  D4 ÔÇö Read initial Digital Twin state[0m
+    [92mÔ£ô[0m GET /student/{id}/twin ÔåÆ 200
+
+    ╬©                    : -0.7578
+    risk_label           : At-Risk
+    overall_pass_prob    : 0.870
+    knowledge_gaps       : ['stack_frames', 'recursion']
+    primary_root_cause   : None
+    recommended_focus    : Focus on 'recursion' ÔÇö mastery 35%. 
+    [92mÔ£ô[0m Recursion in knowledge_gaps  [93m(gaps=['stack_frames', 'recursion'])[0m
+    [92mÔ£ô[0m Pass probability < 0.9 (student is at risk)  [93m(0.870)[0m
+
+  [1m[96mÔûÂ  D5 ÔÇö Root cause diagnosis (DAG traversal)[0m
+    [92mÔ£ô[0m POST /diagnosis/root-cause ÔåÆ 200
+    [92mÔ£ô[0m Root cause detected  [93m(primary='stack_frames')[0m
+    [92mÔ£ô[0m Root cause is a prerequisite of recursion ('stack_frames')
+    [92mÔ£ô[0m Causal chain includes multiple steps  [93m(['Stack Frames', 'Recursion'])[0m
+
+  [1m[96mÔûÂ  D6 ÔÇö Intervention selection[0m
+    [92mÔ£ô[0m POST /intervention/next ÔåÆ 200
+
+    Recommended action : prerequisite_review
+    Target concept     : recursion
+    Score              : 0.7073
+    Rationale          : Prerequisite gaps are destabilising 'recursion'. Reviewing foundations will unlo
+    [92mÔ£ô[0m Intervention action type set  [93m('prerequisite_review')[0m
+    [92mÔ£ô[0m Target concept identified  [93m('recursion')[0m
+    [92mÔ£ô[0m Action targets a prerequisite or the weak concept  [93m('recursion')[0m
+    [92mÔ£ô[0m Action type 'prerequisite_review' is appropriate for weak student
+
+  [1m[96mÔûÂ  D7 ÔÇö Generate adaptive quiz for recursion[0m
+    [92mÔ£ô[0m POST /assessment/generate ÔåÆ 200
+
+    quiz_id          : 9264036d...
+    n_items          : 5
+    ╬©_at_generation  : -0.7578
+    [92mÔ£ô[0m Quiz items generated  [93m(n=5)[0m
+    [92mÔ£ô[0m Item difficulties near student ╬© (-0.76)  [93m(avg_diff=-0.758)[0m
+
+  [1m[96mÔûÂ  D8 ÔÇö Submit quiz (student improved after studying)[0m
+    [92mÔ£ô[0m POST /assessment/submit ÔåÆ 200
+
+    mastery_pre        : 0.3474
+    mastery_post       : 0.9996
+    mastery_gain       : 0.6521
+    effectiveness      : 0.6916
+    retention          : 0.7500
+    feedback           : Good progress. Mastery gained 65%. Review the explanations b
+    [92mÔ£ô[0m Mastery increased after all-correct quiz  [93m(╬ö=0.6521)[0m
+    [92mÔ£ô[0m Effectiveness score > 0  [93m(0.6916)[0m
+    [92mÔ£ô[0m Retention confidence computed  [93m(0.7500)[0m
+
+  [1m[96mÔûÂ  D9 ÔÇö Read updated Digital Twin (verify improvement)[0m
+    [92mÔ£ô[0m GET /student/{id}/twin ÔåÆ 200 (post-quiz)
+
+           BEFORE    AFTER     CHANGE
+    ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ
+    ╬©      -0.7578  -0.1438  Ôåæ
+    pass%  0.870    0.875    Ôåæ
+    risk   At-Risk  ÔåÆ  Safe
+    rec    0.3474  0.9996  Ôåæ
+    [92mÔ£ô[0m Recursion mastery improved in twin after quiz  [93m(0.3474 ÔåÆ 0.9996)[0m
+    [92mÔ£ô[0m Overall pass probability improved or maintained  [93m(0.870 ÔåÆ 0.875)[0m
+    [92mÔ£ô[0m Twin reports updated ability  [93m(╬©: -0.7578 ÔåÆ -0.1438)[0m
+
+[1mÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ[0m
+[1m  DEMO RESULT: 38/38 checks passed[0m  [92mÔÇö DEMO WORKS Ô£ô[0m
+[1mÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ[0m

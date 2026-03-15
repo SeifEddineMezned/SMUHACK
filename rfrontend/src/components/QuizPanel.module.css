@@ -1,0 +1,208 @@
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-bg);
+  display: flex;
+  align-items: center;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--color-text-primary);
+}
+
+.scoreBadge {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-success);
+  padding: 12px 24px;
+  background: var(--color-success-bg);
+  border-radius: var(--radius-lg);
+  display: inline-block;
+}
+
+.questionsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 12px;
+  padding-bottom: 24px;
+}
+
+.qCard {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all 0.3s ease;
+}
+
+.qCardAnswered {
+  border-color: rgba(59, 130, 246, 0.4);
+}
+
+.qHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.qDiff {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+}
+
+.qText {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  font-family: var(--font-main);
+}
+
+.option:hover {
+  border-color: rgba(59, 130, 246, 0.4);
+  background: var(--color-surface);
+}
+
+@keyframes popSelect {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shakeError {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+}
+
+@keyframes validPop {
+  0% { transform: scale(1); box-shadow: 0 0 0 rgba(16, 185, 129, 0); }
+  50% { transform: scale(1.02); box-shadow: 0 0 20px rgba(16, 185, 129, 0.5); }
+  100% { transform: scale(1); box-shadow: 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.optSelected {
+  background: var(--color-accent-glow) !important;
+  border-color: var(--color-accent) !important;
+  animation: popSelect 0.2s ease forwards;
+}
+
+.optSelected .optLetter {
+  background: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+}
+
+.optLetter {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-accent);
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.optText {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+.optCorrect {
+  background: var(--color-success-bg) !important;
+  border-color: var(--color-success) !important;
+  cursor: default !important;
+  animation: validPop 0.5s ease-out forwards;
+}
+
+.optCorrect .optLetter {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: white;
+}
+
+.optWrong {
+  background: var(--color-danger-bg) !important;
+  border-color: var(--color-danger) !important;
+  cursor: default !important;
+  animation: shakeError 0.4s ease-in-out forwards;
+}
+
+.optDisabled {
+  opacity: 0.5;
+  cursor: default !important;
+}
+
+.navRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.progress {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.muted {
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+

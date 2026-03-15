@@ -1,0 +1,28 @@
+{
+  "episode_title": "The Stack Frame Explained: Why Recursion Makes Sense",
+  "episode_duration_min": 12,
+  "student_reason": "Targeted specifically for Seif — rebuilding intuition for stack frames before advancing in recursion.",
+  "segments": [
+    {
+      "segment_id": 1,
+      "title": "Introduction: What is a Stack Frame?",
+      "duration_min": 3,
+      "summary": "We open with an everyday analogy — a call centre where each operator has their own desk and case file. The desk is a stack frame.",
+      "self_check_prompt": "Can you describe in one sentence what a stack frame holds?"
+    },
+    {
+      "segment_id": 2,
+      "title": "Building the Stack Together",
+      "duration_min": 5,
+      "summary": "We trace factorial(3) step by step. The host narrates each push and return value out loud, mimicking how a student should think.",
+      "self_check_prompt": "After factorial(1) returns, what happens to its frame? What value does factorial(2) receive?"
+    },
+    {
+      "segment_id": 3,
+      "title": "Connecting to Recursion",
+      "duration_min": 4,
+      "summary": "We reframe recursion entirely: it is not a loop, it is delegation. Each call delegates to a smaller version of itself, trusting the stack to keep score.",
+      "self_check_prompt": "Write out the call stack for fibonacci(4). How many frames are at peak depth?"
+    }
+  ]
+}

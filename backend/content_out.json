@@ -1,0 +1,56 @@
+{
+  "concept_id": "recursion",
+  "concept_name": "Recursion",
+  "difficulty_level": 0.6,
+  "target_student_mastery": 0.9996,
+  "learning_goal": "After studying this material, the student will be able to explain recursion with examples and identify common mistakes.",
+  "key_concepts": [
+    "functions",
+    "stack frames"
+  ],
+  "common_misconceptions": [
+    "thinking that a recursive function can run indefinitely without a base case",
+    "believing stack memory is infinite"
+  ],
+  "key_examples": [
+    "factorial calculation, Fibonacci sequence generation"
+  ],
+  "prerequisite_summary": "The student should understand functions and be familiar with the concept of stack frames.",
+  "slide_outline": [
+    "Slide 1: Introduction to Recursion",
+    "Slide 2: Definition and Purpose of Recursion",
+    "Slide 3: Base Case and Recursive Case",
+    "Slide 4: Examples of Recursion",
+    "Slide 5: Common Mistakes in Recursion"
+  ],
+  "video_outline": [
+    "0:00 - Hook with a simple recursive function example",
+    "1:00 - Explanation of recursion, including stack frames",
+    "2:30 - Factorial calculation as an example",
+    "4:00 - Fibonacci sequence generation",
+    "5:00 - Quiz on common mistakes"
+  ],
+  "podcast_outline": [
+    "Opening: Recursion in programming and its importance",
+    "Explanation: Definition and purpose of recursion",
+    "Deep dive: Examples and common mistakes",
+    "Wrap up: Recap and next steps"
+  ],
+  "narration_script": "Recursion is a function calling itself with a base case to prevent infinite calls. Every recursive function must have a base case that stops the recursion, otherwise it will exhaust stack memory. Let's explore this concept through examples like calculating factorials or generating Fibonacci sequences.",
+  "practice_questions": [
+    "Explain why a recursive function needs a base case.",
+    "Identify common mistakes in recursive functions and provide corrections."
+  ],
+  "recommended_visuals": [
+    "Flowchart of recursion",
+    "Stack frames animation"
+  ],
+  "source_chunks": [
+    "chunk_0",
+    "chunk_1",
+    "chunk_2",
+    "chunk_3",
+    "chunk_4"
+  ],
+  "n_prereqs_covered": 2
+}

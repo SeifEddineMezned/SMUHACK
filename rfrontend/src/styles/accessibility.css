@@ -1,0 +1,102 @@
+/* ============================================================
+   ACCESSIBILITY OVERRIDES
+   Applied via body class: .dyslexia-mode and .focus-mode
+   ============================================================ */
+
+/* ---- DYSLEXIA-FRIENDLY MODE ---- */
+body.dyslexia-mode {
+  --font-main: 'Comic Sans MS', sans-serif; /* Fallback for dyslexic readability */
+  --a11y-font-scale: 1.15;
+  --a11y-line-height: 2.0;
+  --a11y-word-spacing: 0.15em;
+  font-size: calc(16px * var(--a11y-font-scale));
+  line-height: var(--a11y-line-height);
+  word-spacing: var(--a11y-word-spacing);
+}
+
+body.dyslexia-mode p,
+body.dyslexia-mode li,
+body.dyslexia-mode span:not(.badge):not(.label-eyebrow) {
+  line-height: 2.0;
+  letter-spacing: 0.05em;
+  word-spacing: 0.15em;
+  max-width: 55ch;
+  font-size: 1.1em;
+  color: #000000;
+}
+
+body.dyslexia-mode h1,
+body.dyslexia-mode h2,
+body.dyslexia-mode h3 {
+  color: #000000;
+  letter-spacing: 0.05em;
+}
+
+body.dyslexia-mode .clean-card {
+  background: #fdfdfd;
+  border-width: 2px;
+  border-color: #94a3b8;
+}
+
+/* Dyslexia indicator */
+body.dyslexia-mode::after {
+  content: 'Dyslexia Mode Active';
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  color: #1e3a8a;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 9999;
+  pointer-events: none;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ---- FOCUS MODE (ADHD SUPPORT) ---- */
+
+/* Fade secondary elements */
+body.focus-mode .secondary-element {
+  opacity: 0.4 !important;
+  filter: grayscale(60%);
+  transition: opacity 0.3s ease, filter 0.3s ease;
+}
+
+body.focus-mode .primary-focus-card {
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.4) !important;
+  transform: scale(1.02);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  z-index: 10;
+  background: #ffffff;
+}
+
+body.focus-mode .screen-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(248, 250, 252, 0.5); /* Lighter dimming */
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Focus mode pseudo */
+body.focus-mode::after {
+  content: 'Focus Mode Active';
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  color: #064e3b;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 9999;
+  pointer-events: none;
+  box-shadow: var(--shadow-sm);
+}

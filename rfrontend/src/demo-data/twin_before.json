@@ -1,0 +1,17 @@
+{
+  "student_id": "student_seif_demo",
+  "student_name": "Seif",
+  "snapshot_type": "before",
+  "theta": -0.7578,
+  "risk_label": "At-Risk",
+  "overall_pass_prob": 0.520,
+  "knowledge_gaps": ["stack_frames", "recursion"],
+  "concept_masteries": {
+    "functions": 0.9668,
+    "stack_frames": 0.3660,
+    "recursion": 0.3474
+  },
+  "recommended_focus": "Focus on 'recursion' — mastery 35%",
+  "readiness_indicator": "Not Ready",
+  "primary_root_cause": "stack_frames"
+}

@@ -1,0 +1,14 @@
+{
+  "student_id": "pytest_684e5b56",
+  "diagnoses": [
+    {
+      "weak_concept_id": "stack_frames",
+      "weak_concept_name": "SF",
+      "weak_concept_mastery": 0.3534,
+      "root_causes": [],
+      "causal_chain_display": []
+    }
+  ],
+  "primary_root_cause": null,
+  "summary": "Found 1 weak concept(s). No upstream root causes detected \u2014 gaps are foundational."
+}

@@ -1,0 +1,87 @@
+{
+  "generation_metadata": {
+    "student_id": "student_seif_demo",
+    "concept_id": "recursion",
+    "concept_name": "Recursion",
+    "generated_for_reason": "Student repeatedly failed 'recursion' questions due to a gap in 'recursion', leading to Safe status.",
+    "intervention_type": "prerequisite_review",
+    "recommended_modality": "podcast",
+    "modality_reason": "Audio explanation of 'recursion' suits spaced repetition review for safe risk."
+  },
+  "student_state_snapshot": {
+    "student_level": "advanced",
+    "current_mastery": 0.9996,
+    "target_mastery": 0.85,
+    "mastery_gap": 0.0,
+    "ability_theta": -0.1438,
+    "risk_label": "Safe",
+    "root_cause_chain": [
+      "recursion"
+    ],
+    "prerequisite_focus": "recursion"
+  },
+  "pedagogical_strategy": {
+    "learning_goal": "The student will build a stable mental model of recursion by strengthening understanding of base cases.",
+    "remediation_goal": "Repair the assumption that without a base case, recursive functions recurse infinitely and exhaust stack memory.",
+    "targeted_misconceptions": [
+      "infinite recursion",
+      "stack overflow"
+    ]
+  },
+  "expected_outcomes": {
+    "expected_mastery_gain": 0.15,
+    "expected_risk_reduction": "Safe",
+    "expected_theta_gain": 0.3,
+    "next_concept_if_successful": "advanced_application"
+  },
+  "assessment_alignment": {
+    "assessment_targets": [
+      "trace application of recursion",
+      "identify boundary of recursion"
+    ],
+    "post_learning_check_type": "conceptual",
+    "expected_question_difficulty": 0.0562
+  },
+  "grounding_context": {
+    "course_grounding_summary": "Recursion involves a function calling itself with a base case to prevent infinite calls. Every recursive function must have a base case that stops the recursion, otherwise it recurses infinitely and exhausts stack memory.",
+    "source_chunks": [
+      "chunk_0",
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4"
+    ]
+  },
+  "asset_outlines": {
+    "slide_outline": [
+      {
+        "slide_number": 1,
+        "title": "Why Recursion Relies on Base Cases",
+        "content": "Recursion is a function calling itself. It requires a base case to stop the recursion."
+      },
+      {
+        "slide_number": 2,
+        "title": "Recap: Base Case",
+        "content": "Every recursive function must have a base case that stops the recursion. Without one, it recurses infinitely and exhausts stack memory."
+      }
+    ],
+    "video_outline": [
+      "0:00 - Hook into real-world examples of recursion.",
+      "1:00 - Visual explanation of how base cases prevent infinite calls.",
+      "2:30 - Applying base cases to solve problems."
+    ],
+    "podcast_outline": [
+      "Intro",
+      "Analogy for the importance of base cases in preventing infinite recursion.",
+      "Explanation of how base cases ensure recursive functions terminate successfully."
+    ],
+    "narration_script": "Recursion is a function calling itself. It requires a base case to stop the recursion. Without one, it recurses infinitely and exhausts stack memory.",
+    "practice_questions": [
+      "Identify the base case in these examples: [Example 1], [Example 2]."
+    ],
+    "visual_plan": [
+      "Diagram of recursive calls with and without a base case.",
+      "Animation showing how base cases prevent infinite recursion."
+    ]
+  }
+}

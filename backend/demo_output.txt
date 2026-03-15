@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\msi\Desktop\SMUHACK\backend\scripts\demo_seif.py", line 441, in <module>
+    main()
+  File "C:\Users\msi\Desktop\SMUHACK\backend\scripts\demo_seif.py", line 101, in main
+    print(f"\n{BD}{'\u2550'*58}{RS}")
+  File "C:\Users\msi\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 6-63: character maps to <undefined>

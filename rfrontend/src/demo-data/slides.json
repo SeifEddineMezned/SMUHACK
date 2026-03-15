@@ -1,0 +1,46 @@
+{
+  "title": "Reviewing Recursion: Stack Frames Foundation",
+  "subtitle": "Understanding the prerequisite — Stack Frames",
+  "student_focus_note": "Generated specifically to target your prerequisite gap in Stack Frames.",
+  "slides": [
+    {
+      "slide_number": 1,
+      "title": "Why Stack Frames Are the Key to Recursion",
+      "purpose": "context_setting",
+      "body_points": [
+        "Every time a function is called, the computer creates a new 'frame' in memory.",
+        "This frame stores local variables and tracks where to return after the call.",
+        "Recursion is simply functions calling themselves — each call gets its own frame."
+      ],
+      "visual_type": "diagram",
+      "visual_description": "Animated stack of frames being pushed one by one",
+      "speaker_notes": "Ground the student: recursion is not magic, it's just the stack in motion."
+    },
+    {
+      "slide_number": 2,
+      "title": "Visualising the Call Stack",
+      "purpose": "remediation",
+      "body_points": [
+        "Each recursive call adds a new frame on top of the stack.",
+        "When the base case is reached, frames unwind — LIFO order.",
+        "Total memory = depth of recursion × size per frame."
+      ],
+      "visual_type": "animation",
+      "visual_description": "Side-by-side: code on left, growing stack on right",
+      "speaker_notes": "Use factorial(3) as the example: walk through each frame carefully."
+    },
+    {
+      "slide_number": 3,
+      "title": "From Stack Frames to Recursion",
+      "purpose": "application",
+      "body_points": [
+        "Now you can read any recursive function as a series of frame pushes.",
+        "The base case is the frame that stops the tower from growing.",
+        "Return values flow back down through each frame in reverse."
+      ],
+      "visual_type": "diagram",
+      "visual_description": "Arrows showing return values flowing back down the stack",
+      "speaker_notes": "Consolidation: students should be able to trace factorial(3) by hand."
+    }
+  ]
+}
